@@ -1,0 +1,27 @@
+{
+  "entries": 70,
+  "status": {
+    "resolved": 68,
+    "review_required": 2
+  },
+  "abstracts": 65,
+  "coverage_by_lecture": {
+    "1": 4,
+    "2": 5,
+    "3": 5,
+    "4": 5,
+    "5": 5,
+    "6": 5,
+    "7": 5,
+    "8": 5,
+    "9": 5,
+    "10": 3,
+    "11": 4,
+    "12": 5,
+    "13": 4,
+    "14": 5
+  },
+  "override_status": {
+    "resolved": 11
+  }
+}

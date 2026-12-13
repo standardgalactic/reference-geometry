@@ -1,0 +1,20 @@
+{
+  "Wahba1976L1O1": {
+    "doi": "10.1016/0030-5073(76)90038-6",
+    "status": "metadata_unavailable",
+    "attempted": ["OpenAlex", "EuropePMC", "Crossref"],
+    "next_source": "publisher"
+  },
+  "Rumelhart1986L10O1": {
+    "doi": "10.1038/323533a0",
+    "status": "metadata_unavailable",
+    "attempted": ["OpenAlex", "EuropePMC", "Crossref"],
+    "next_source": "publisher"
+  },
+  "Sutton1988L11O1": {
+    "doi": "10.1007/BF00115009",
+    "status": "metadata_unavailable",
+    "attempted": ["OpenAlex", "EuropePMC", "Crossref"],
+    "next_source": "author_archive"
+  }
+}

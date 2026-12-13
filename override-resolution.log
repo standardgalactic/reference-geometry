@@ -1,0 +1,38 @@
+Bridgman2019L1C2 resolved True
+Kenrick2010L1O2 resolved True
+Border2019L2O3 resolved True
+Bullmore2009L4O3 resolved True
+Sanz2013L5O3 resolved True
+Button2013L8C1 resolved True
+Ioannidis2005L8O1 resolved True
+He2016L10O3 resolved True
+Schrimpf2021L12O2 resolved True
+Cogitate2025L13O3 resolved True
+Hoge2023L14C2 resolved True
+{
+  "entries": 70,
+  "status": {
+    "resolved": 68,
+    "review_required": 2
+  },
+  "abstracts": 65,
+  "coverage_by_lecture": {
+    "1": 4,
+    "2": 5,
+    "3": 5,
+    "4": 5,
+    "5": 5,
+    "6": 5,
+    "7": 5,
+    "8": 5,
+    "9": 5,
+    "10": 3,
+    "11": 4,
+    "12": 5,
+    "13": 4,
+    "14": 5
+  },
+  "override_status": {
+    "resolved": 11
+  }
+}

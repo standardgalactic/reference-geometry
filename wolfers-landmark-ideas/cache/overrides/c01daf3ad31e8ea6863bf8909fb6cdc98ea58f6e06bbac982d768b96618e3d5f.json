@@ -1,0 +1,1 @@
+{"version": "6.9", "hitCount": 0, "request": {"queryString": "DOI:\"10.1109/cvpr.2016.90\"", "resultType": "core", "cursorMark": "*", "pageSize": 10, "sort": "", "synonym": false}, "resultList": {"result": []}}

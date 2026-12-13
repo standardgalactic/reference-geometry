@@ -1,0 +1,81 @@
+Maslow1943L1C1 resolved abstract
+Bridgman2019L1C2 review_required 
+Wahba1976L1O1 resolved 
+Kenrick2010L1O2 review_required 
+Tay2011L1O3 resolved abstract
+Bouchard1990L2C1 resolved abstract
+Polderman2015L2C2 resolved 
+Caspi2003L2O1 resolved abstract
+Plomin2016L2O2 resolved abstract
+Border2019L2O3 review_required 
+Pinto2017L3C1 resolved abstract
+Güntürkün2020L3C2 resolved abstract
+Vingerhoets2019L3O1 resolved 
+Broca1865L3O2 resolved abstract
+Geschwind1968L3O3 resolved abstract
+Glasser2016L4C1 resolved 
+Seguin2023L4C2 resolved 
+Yeo2011L4O1 resolved abstract
+Sporns2005L4O2 resolved abstract
+Bullmore2009L4O3 review_required 
+Breakspear2017L5C1 resolved 
+Durstewitz2023L5C2 resolved 
+Deco2011L5O1 resolved 
+Cocchi2017L5O2 resolved 
+Sanz2013L5O3 review_required 
+Rao1999L6C1 resolved 
+Friston2010L6C2 resolved 
+Clark2013L6O1 resolved abstract
+Millidge2022L6O2 resolved abstract
+Adams2013L6O3 resolved abstract
+Schultz1997L7C1 resolved abstract
+Montague1996L7C2 resolved abstract
+Berridge1998L7O1 resolved 
+Steinberg2013L7O2 resolved 
+Dabney2020L7O3 resolved 
+Button2013L8C1 review_required 
+Marek2022L8C2 resolved abstract
+Ioannidis2005L8O1 review_required 
+Miller2016L8O2 resolved 
+Paus2010L8O3 resolved abstract
+Marquand2016L9C1 resolved abstract
+Bethlehem2022L9C2 resolved abstract
+Wolfers2018L9O1 resolved abstract
+Rutherford2022L9O2 resolved abstract
+Sharma2026L9O3 resolved abstract
+Krizhevsky2012L10C1 review_required 
+LeCun2015L10C2 resolved 
+Rumelhart1986L10O1 resolved 
+Yamins2016L10O2 resolved 
+He2016L10O3 review_required 
+Silver2017L11C1 resolved 
+Mnih2015L11C2 resolved 
+Sutton1988L11O1 resolved 
+Botvinick2020L11O2 resolved 
+Ouyang2022L11O3 resolved abstract
+Vaswani2017L12C1 resolved abstract
+Stade2024L12C2 resolved abstract
+Kaplan2020L12O1 resolved abstract
+Schrimpf2021L12O2 review_required 
+Kosinski2024L12O3 resolved abstract
+Chalmers1995L13C1 resolved abstract
+Dehaene2011L13C2 resolved 
+Tononi2008L13O1 resolved abstract
+Seth2015L13O2 review_required 
+Cogitate2025L13O3 review_required 
+Tang2015L14C1 resolved 
+Hoge2023L14C2 review_required 
+Nisbett1977L14O1 resolved abstract
+Fox2012L14O2 resolved abstract
+Dahl2015L14O3 resolved 
+{
+  "source_sha256": "06152f5e38ecbeb43ab7ed8e0437610842588ef5ef67bfc0689db7082b132e61",
+  "entries": 70,
+  "status": {
+    "resolved": 57,
+    "review_required": 13
+  },
+  "abstracts": 32,
+  "threshold": 0.9,
+  "ambiguity_margin": 0.05
+}

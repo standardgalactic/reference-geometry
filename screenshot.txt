@@ -1,0 +1,296 @@
+{
+  "DOI": "10.1176/appi.ajp.2018.18070881",
+  "title": [
+    "No Support for Historical Candidate Gene or Candidate Gene-by-Interaction Hypotheses for Major Depression Across Multiple Large Samples"
+  ],
+  "author": [
+    {
+      "given": "Richard",
+      "family": "Border",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "The Institute for Behavioral Genetics (Border, Johnson, Evans, Smolen, Keller), the Department of Psychology and Neuroscience (Border, Berley, Keller), the Department of Applied Mathematics (Border), and the Department of Ecology and Evolutionary Biology (Evans), University of Colorado Boulder, Boulder; the Department of Psychiatry, Washington University School of Medicine, St. Louis (Johnson); the Department of Genetics and Psychiatry, University of North Carolina at Chapel Hill (Sullivan); and the..."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Emma C.",
+      "family": "Johnson",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "The Institute for Behavioral Genetics (Border, Johnson, Evans, Smolen, Keller), the Department of Psychology and Neuroscience (Border, Berley, Keller), the Department of Applied Mathematics (Border), and the Department of Ecology and Evolutionary Biology (Evans), University of Colorado Boulder, Boulder; the Department of Psychiatry, Washington University School of Medicine, St. Louis (Johnson); the Department of Genetics and Psychiatry, University of North Carolina at Chapel Hill (Sullivan); and the..."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Luke M.",
+      "family": "Evans",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "The Institute for Behavioral Genetics (Border, Johnson, Evans, Smolen, Keller), the Department of Psychology and Neuroscience (Border, Berley, Keller), the Department of Applied Mathematics (Border), and the Department of Ecology and Evolutionary Biology (Evans), University of Colorado Boulder, Boulder; the Department of Psychiatry, Washington University School of Medicine, St. Louis (Johnson); the Department of Genetics and Psychiatry, University of North Carolina at Chapel Hill (Sullivan); and the..."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Andrew",
+      "family": "Smolen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "The Institute for Behavioral Genetics (Border, Johnson, Evans, Smolen, Keller), the Department of Psychology and Neuroscience (Border, Berley, Keller), the Department of Applied Mathematics (Border), and the Department of Ecology and Evolutionary Biology (Evans), University of Colorado Boulder, Boulder; the Department of Psychiatry, Washington University School of Medicine, St. Louis (Johnson); the Department of Genetics and Psychiatry, University of North Carolina at Chapel Hill (Sullivan); and the..."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Noah",
+      "family": "Berley",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "The Institute for Behavioral Genetics (Border, Johnson, Evans, Smolen, Keller), the Department of Psychology and Neuroscience (Border, Berley, Keller), the Department of Applied Mathematics (Border), and the Department of Ecology and Evolutionary Biology (Evans), University of Colorado Boulder, Boulder; the Department of Psychiatry, Washington University School of Medicine, St. Louis (Johnson); the Department of Genetics and Psychiatry, University of North Carolina at Chapel Hill (Sullivan); and the..."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Patrick F.",
+      "family": "Sullivan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "The Institute for Behavioral Genetics (Border, Johnson, Evans, Smolen, Keller), the Department of Psychology and Neuroscience (Border, Berley, Keller), the Department of Applied Mathematics (Border), and the Department of Ecology and Evolutionary Biology (Evans), University of Colorado Boulder, Boulder; the Department of Psychiatry, Washington University School of Medicine, St. Louis (Johnson); the Department of Genetics and Psychiatry, University of North Carolina at Chapel Hill (Sullivan); and the..."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Matthew C.",
+      "family": "Keller",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "The Institute for Behavioral Genetics (Border, Johnson, Evans, Smolen, Keller), the Department of Psychology and Neuroscience (Border, Berley, Keller), the Department of Applied Mathematics (Border), and the Department of Ecology and Evolutionary Biology (Evans), University of Colorado Boulder, Boulder; the Department of Psychiatry, Washington University School of Medicine, St. Louis (Johnson); the Department of Genetics and Psychiatry, University of North Carolina at Chapel Hill (Sullivan); and the..."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2019,
+        5,
+        1
+      ]
+    ]
+  },
+  "container-title": [
+    "American Journal of Psychiatry"
+  ]
+}
+{
+  "DOI": "10.1109/cvpr.2016.90",
+  "title": [
+    "Deep Residual Learning for Image Recognition"
+  ],
+  "author": [
+    {
+      "given": "Kaiming",
+      "family": "He",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xiangyu",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Shaoqing",
+      "family": "Ren",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jian",
+      "family": "Sun",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2016,
+        6
+      ]
+    ]
+  },
+  "container-title": [
+    "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)"
+  ]
+}
+curl: (22) The requested URL returned error: 404
+(.venv) [0.517s] bonobo@Memex:~/reference-corpora$ curl -fsSG \
+    'https://www.ebi.ac.uk/europepmc/webservices/rest/search' \
+    --data-urlencode 'query=DOI:10.1038/4580' \
+    --data-urlencode 'resultType=core' \
+    --data-urlencode 'format=json' |
+    jq '.resultList.result[] | {
+        title,
+        doi,
+        pmid,
+        abstractText
+    }'
+{
+  "title": "Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects.",
+  "doi": "10.1038/4580",
+  "pmid": "10195184",
+  "abstractText": "We describe a model of visual processing in which feedback connections from a higher- to a lower-order visual cortical area carry predictions of lower-level neural activities, whereas the feedforward connections carry the residual errors between the predictions and the actual lower-level activities. When exposed to natural images, a hierarchical network of model neurons implementing such a model developed simple-cell-like receptive fields. A subset of neurons responsible for carrying the residual errors showed endstopping and other extra-classical receptive-field effects. These results suggest that rather than being exclusively feedforward phenomena, nonclassical surround effects in the visual cortex may also result from cortico-cortical feedback as a consequence of the visual system using an efficient hierarchical strategy for encoding natural images."
+}
+(.venv) [12.968s] bonobo@Memex:~/reference-corpora$ curl -fsSG \
+    'https://www.ebi.ac.uk/europepmc/webservices/rest/search' \
+    --data-urlencode 'query=DOI:10.1038/nrn2787' \
+    --data-urlencode 'resultType=core' \
+    --data-urlencode 'format=json' |
+    jq '.resultList.result[] | {
+        title,
+        doi,
+        pmid,
+        abstractText
+    }'
+{
+  "title": "The free-energy principle: a unified brain theory?",
+  "doi": "10.1038/nrn2787",
+  "pmid": "20068583",
+  "abstractText": "A free-energy principle has been proposed recently that accounts for action, perception and learning. This Review looks at some key brain theories in the biological (for example, neural Darwinism) and physical (for example, information theory and optimal control theory) sciences from the free-energy perspective. Crucially, one key theme runs through each of these theories - optimization. Furthermore, if we look closely at what is optimized, the same quantity keeps emerging, namely value (expected reward, expected utility) or its complement, surprise (prediction error, expected cost). This is the quantity that is optimized under the free-energy principle, which suggests that several global brain theories might be unified within a free-energy framework."
+}
+(.venv) [34.819s] bonobo@Memex:~/reference-corpora$ jq -r '
+    select(.status == "resolved") |
+    [.id, .source_title, .doi] | @tsv
+' wolfers-landmark-ideas/registry.jsonl
+Maslow1943L1C1  A theory of human motivation    https://doi.org/10.1037/h0054346
+Wahba1976L1O1   Maslow reconsidered: a review of research on the need hierarchy theory  https://doi.org/10.1016/0030-5073(76)90038-6
+Tay2011L1O3     Needs and subjective well-being around the world        https://doi.org/10.1037/a0023779
+Bouchard1990L2C1        Sources of human psychological differences: the Minnesota Study of Twins Reared Apart   https://doi.org/10.1126/science.2218526
+Polderman2015L2C2       Meta-analysis of the heritability of human traits based on fifty years of twin studies  https://doi.org/10.1038/ng.3285
+Caspi2003L2O1   Influence of life stress on depression: moderation by a polymorphism in the 5-HTT gene  https://doi.org/10.1126/science.1083968
+Plomin2016L2O2  Top 10 replicated findings from behavioral genetics     https://doi.org/10.1177/1745691615617439
+Pinto2017L3C1   Split brain: divided perception but undivided consciousness     https://doi.org/10.1093/brain/aww358
+Güntürkün2020L3C2       Brain lateralization: a comparative perspective https://doi.org/10.1152/physrev.00006.2019
+Vingerhoets2019L3O1     Phenotypes in hemispheric functional segregation? Perspectives and challenges   https://doi.org/10.1016/j.plrev.2019.06.002
+Broca1865L3O2   Sur le siège de la faculté du langage articulé  https://doi.org/10.3406/bmsap.1865.9495
+Geschwind1968L3O3       Human brain: left-right asymmetries in temporal speech region   https://doi.org/10.1126/science.161.3837.186
+Glasser2016L4C1 A multi-modal parcellation of human cerebral cortex     https://doi.org/10.1038/nature18933
+Seguin2023L4C2  Brain network communication: concepts, models and applications  https://doi.org/10.1038/s41583-023-00718-5
+Yeo2011L4O1     The organization of the human cerebral cortex estimated by intrinsic functional connectivity    https://doi.org/10.1152/jn.00338.2011
+Sporns2005L4O2  The human connectome: a structural description of the human brain       https://doi.org/10.1371/journal.pcbi.0010042
+Breakspear2017L5C1      Dynamic models of large-scale brain activity    https://doi.org/10.1038/nn.4497
+Durstewitz2023L5C2      Reconstructing computational system dynamics from neural data with recurrent neural networks    https://doi.org/10.1038/s41583-023-00740-7
+Deco2011L5O1    Emerging concepts for the dynamical organization of resting-state activity in the brain https://doi.org/10.1038/nrn2961
+Cocchi2017L5O2  Criticality in the brain: a synthesis of neurobiology, models and cognition     https://doi.org/10.1016/j.pneurobio.2017.07.002
+Rao1999L6C1     Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects   https://doi.org/10.1038/4580
+Friston2010L6C2 The free-energy principle: a unified brain theory?      https://doi.org/10.1038/nrn2787
+Clark2013L6O1   Whatever next? Predictive brains, situated agents, and the future of cognitive science  https://doi.org/10.1017/s0140525x12000477
+Millidge2022L6O2        Predictive coding: a theoretical and experimental review        https://doi.org/10.48550/arxiv.2107.12979
+Adams2013L6O3   The computational anatomy of psychosis  https://doi.org/10.3389/fpsyt.2013.00047
+Schultz1997L7C1 A neural substrate of prediction and reward     https://doi.org/10.1126/science.275.5306.1593
+Montague1996L7C2        A framework for mesencephalic dopamine systems based on predictive Hebbian learning     https://doi.org/10.1523/jneurosci.16-05-01936.1996
+Berridge1998L7O1        What is the role of dopamine in reward: hedonic impact, reward learning, or incentive salience? https://doi.org/10.1016/s0165-0173(98)00019-8
+Steinberg2013L7O2       A causal link between prediction errors, dopamine neurons and learning  https://doi.org/10.1038/nn.3413
+Dabney2020L7O3  A distributional code for value in dopamine-based reinforcement learning        https://doi.org/10.1038/s41586-019-1924-6
+Marek2022L8C2   Reproducible brain-wide association studies require thousands of individuals    https://doi.org/10.1038/s41586-022-04492-9
+Miller2016L8O2  Multimodal population brain imaging in the UK Biobank prospective epidemiological study https://doi.org/10.1038/nn.4393
+Paus2010L8O3    Population neuroscience: why and how    https://doi.org/10.1002/hbm.21069
+Marquand2016L9C1        Understanding heterogeneity in clinical cohorts using normative models: beyond case-control studies  https://doi.org/10.1016/j.biopsych.2015.12.023
+Bethlehem2022L9C2       Brain charts for the human lifespan     https://doi.org/10.1038/s41586-022-04554-y
+Wolfers2018L9O1 Mapping the heterogeneous phenotype of schizophrenia and bipolar disorder using normative models        https://doi.org/10.1001/jamapsychiatry.2018.2467
+Rutherford2022L9O2      Charting brain growth and aging at high spatial precision       https://doi.org/10.7554/elife.72904
+Sharma2026L9O3  Transferable conditional brain charts link cortico-subcortical structure to Alzheimer's disease progression  https://doi.org/10.48550/arxiv.2610.21660
+LeCun2015L10C2  Deep learning   https://doi.org/10.1038/nature14539
+Rumelhart1986L10O1      Learning representations by back-propagating errors     https://doi.org/10.1038/323533a0
+Yamins2016L10O2 Using goal-driven deep learning models to understand sensory cortex     https://doi.org/10.1038/nn.4244
+Silver2017L11C1 Mastering the game of Go without human knowledge        https://doi.org/10.1038/nature24270
+Mnih2015L11C2   Human-level control through deep reinforcement learning https://doi.org/10.1038/nature14236
+Sutton1988L11O1 Learning to predict by the methods of temporal differences      https://doi.org/10.1007/bf00115009
+Botvinick2020L11O2      Deep reinforcement learning and its neuroscientific implications        https://doi.org/10.1016/j.neuron.2020.06.014
+Ouyang2022L11O3 Training language models to follow instructions with human feedback     https://doi.org/10.52202/068431-2011
+Vaswani2017L12C1        Attention is all you need       https://doi.org/10.48550/arxiv.1706.03762
+Stade2024L12C2  Large language models could change the future of behavioral healthcare: a proposal for responsible development and evaluation https://doi.org/10.1038/s44184-024-00056-z
+Kaplan2020L12O1 Scaling laws for neural language models https://doi.org/10.48550/arxiv.2001.08361
+Kosinski2024L12O3       Evaluating large language models in theory of mind tasks        https://doi.org/10.1073/pnas.2405460121
+Chalmers1995L13C1       Facing up to the problem of consciousness       https://doi.org/10.7551/mitpress/6860.003.0003
+Dehaene2011L13C2        Experimental and theoretical approaches to conscious processing https://doi.org/10.1016/j.neuron.2011.03.018
+Tononi2008L13O1 Consciousness as integrated information: a provisional manifesto        https://doi.org/10.2307/25470707
+Tang2015L14C1   The neuroscience of mindfulness meditation      https://doi.org/10.1038/nrn3916
+Nisbett1977L14O1        Telling more than we can know: verbal reports on mental processes       https://doi.org/10.1037/0033-295x.84.3.231
+Fox2012L14O2    Meditation experience predicts introspective accuracy   https://doi.org/10.1371/journal.pone.0045370
+Dahl2015L14O3   Reconstructing and deconstructing the self: cognitive mechanisms in meditation practice https://doi.org/10.1016/j.tics.2015.07.001
+

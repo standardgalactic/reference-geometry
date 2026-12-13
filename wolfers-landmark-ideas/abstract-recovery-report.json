@@ -1,0 +1,28 @@
+{
+  "entries": 70,
+  "new_abstracts": 22,
+  "total_abstracts": 54,
+  "coverage": 0.7714285714285715,
+  "retrieval_status": {
+    "already_available": 32,
+    "identity_unresolved": 13,
+    "not_available": 3,
+    "recovered": 22
+  },
+  "coverage_by_lecture": {
+    "1": 2,
+    "2": 4,
+    "3": 5,
+    "4": 4,
+    "5": 4,
+    "6": 5,
+    "7": 5,
+    "8": 3,
+    "9": 5,
+    "10": 2,
+    "11": 4,
+    "12": 4,
+    "13": 3,
+    "14": 4
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "source_sha256": "06152f5e38ecbeb43ab7ed8e0437610842588ef5ef67bfc0689db7082b132e61",
+  "entries": 70,
+  "status": {
+    "resolved": 38,
+    "review_required": 12,
+    "api_error": 20
+  },
+  "abstracts": 21,
+  "threshold": 0.9,
+  "ambiguity_margin": 0.05
+}

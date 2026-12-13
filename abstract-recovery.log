@@ -1,0 +1,98 @@
+Maslow1943L1C1 already_available
+Bridgman2019L1C2 identity_unresolved
+Wahba1976L1O1 not_available
+Kenrick2010L1O2 identity_unresolved
+Tay2011L1O3 already_available
+Bouchard1990L2C1 already_available
+Polderman2015L2C2 recovered
+Caspi2003L2O1 already_available
+Plomin2016L2O2 already_available
+Border2019L2O3 identity_unresolved
+Pinto2017L3C1 already_available
+Güntürkün2020L3C2 already_available
+Vingerhoets2019L3O1 recovered
+Broca1865L3O2 already_available
+Geschwind1968L3O3 already_available
+Glasser2016L4C1 recovered
+Seguin2023L4C2 recovered
+Yeo2011L4O1 already_available
+Sporns2005L4O2 already_available
+Bullmore2009L4O3 identity_unresolved
+Breakspear2017L5C1 recovered
+Durstewitz2023L5C2 recovered
+Deco2011L5O1 recovered
+Cocchi2017L5O2 recovered
+Sanz2013L5O3 identity_unresolved
+Rao1999L6C1 recovered
+Friston2010L6C2 recovered
+Clark2013L6O1 already_available
+Millidge2022L6O2 already_available
+Adams2013L6O3 already_available
+Schultz1997L7C1 already_available
+Montague1996L7C2 already_available
+Berridge1998L7O1 recovered
+Steinberg2013L7O2 recovered
+Dabney2020L7O3 recovered
+Button2013L8C1 identity_unresolved
+Marek2022L8C2 already_available
+Ioannidis2005L8O1 identity_unresolved
+Miller2016L8O2 recovered
+Paus2010L8O3 already_available
+Marquand2016L9C1 already_available
+Bethlehem2022L9C2 already_available
+Wolfers2018L9O1 already_available
+Rutherford2022L9O2 already_available
+Sharma2026L9O3 already_available
+Krizhevsky2012L10C1 identity_unresolved
+LeCun2015L10C2 recovered
+Rumelhart1986L10O1 not_available
+Yamins2016L10O2 recovered
+He2016L10O3 identity_unresolved
+Silver2017L11C1 recovered
+Mnih2015L11C2 recovered
+Sutton1988L11O1 not_available
+Botvinick2020L11O2 recovered
+Ouyang2022L11O3 already_available
+Vaswani2017L12C1 already_available
+Stade2024L12C2 already_available
+Kaplan2020L12O1 already_available
+Schrimpf2021L12O2 identity_unresolved
+Kosinski2024L12O3 already_available
+Chalmers1995L13C1 already_available
+Dehaene2011L13C2 recovered
+Tononi2008L13O1 already_available
+Seth2015L13O2 identity_unresolved
+Cogitate2025L13O3 identity_unresolved
+Tang2015L14C1 recovered
+Hoge2023L14C2 identity_unresolved
+Nisbett1977L14O1 already_available
+Fox2012L14O2 already_available
+Dahl2015L14O3 recovered
+{
+  "entries": 70,
+  "new_abstracts": 22,
+  "total_abstracts": 54,
+  "coverage": 0.7714285714285715,
+  "retrieval_status": {
+    "already_available": 32,
+    "identity_unresolved": 13,
+    "not_available": 3,
+    "recovered": 22
+  },
+  "coverage_by_lecture": {
+    "1": 2,
+    "2": 4,
+    "3": 5,
+    "4": 4,
+    "5": 4,
+    "6": 5,
+    "7": 5,
+    "8": 3,
+    "9": 5,
+    "10": 2,
+    "11": 4,
+    "12": 4,
+    "13": 3,
+    "14": 4
+  }
+}
